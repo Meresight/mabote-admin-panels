@@ -1,0 +1,26 @@
+# XAMPP specific files
+*.log
+*.tmp
+*.bak
+
+# Database files
+*.sql
+*.db
+
+# Configuration files with sensitive data
+config_local.php
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
